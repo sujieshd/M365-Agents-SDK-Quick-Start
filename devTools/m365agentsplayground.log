@@ -1,0 +1,80 @@
+debug Telemetry: agents-playground-cli/cliStart {"cleanProperties":{"isExec":"false","argv":"<REDACTED: user-file-path>,<REDACTED: user-file-path>"}}
+
+log Listening on 56150
+log Microsoft 365 Agents Playground is being launched for you to debug the app: http://localhost:56150
+debug started web socket client
+debug started web socket client
+log Waiting for connection of endpoint: http://127.0.0.1:3978/api/messages
+log waiting for 1 resources: http://127.0.0.1:3978/api/messages
+log wait-on(50324) complete
+log Events recording disabled.
+debug Telemetry: agents-playground-server/eventsRecording {"cleanProperties":{"enabled":"false"}}
+
+debug Telemetry: agents-playground-server/getConfig {"cleanProperties":{"internalConfig":"{\"locale\":\"en-US\",\"localTimezone\":\"Asia/Shanghai\",\"channelId\":\"msteams\",\"debugConfig\":{\"eventsRecordingEnabled\":false}}"}}
+
+debug Telemetry: agents-playground-server/error {"cleanProperties":{"stack":"\"Error: Request failed with status code 500\\n    at exports.UserBotError (<REDACTED: user-file-path>:2:1255233)\\n    at InstallationUserBotAccessor.handleAxiosError (<REDACTED: user-file-path>:2:2235395)\\n    at InstallationUserBotAccessor.sendActivity (<REDACTED: user-file-path>:2:2234668)\\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)\\n    at async InstallationUserBotAccessor.sendInstallationUpdateActivity (<REDACTED: user-file-path>:2:2179691)\"","message":"\"Request failed with status code 500\"","code":"\"UserBotError\"","innerHttpError":"{\"statusCode\":500,\"body\":\"500 Internal Server Error\\n\\nServer got itself in trouble\"}"}}
+
+log InternalServiceError: Request failed with status code 500
+    at exports.UserBotError (C:\Users\jiesu\AppData\Roaming\npm\node_modules\@microsoft\teams-app-test-tool\dist\index.js:2:1255233)
+    at InstallationUserBotAccessor.handleAxiosError (C:\Users\jiesu\AppData\Roaming\npm\node_modules\@microsoft\teams-app-test-tool\dist\index.js:2:2235395)
+    at InstallationUserBotAccessor.sendActivity (C:\Users\jiesu\AppData\Roaming\npm\node_modules\@microsoft\teams-app-test-tool\dist\index.js:2:2234668)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async InstallationUserBotAccessor.sendInstallationUpdateActivity (C:\Users\jiesu\AppData\Roaming\npm\node_modules\@microsoft\teams-app-test-tool\dist\index.js:2:2179691) {
+  code: 'UserBotError',
+  innerHttpError: {
+    statusCode: 500,
+    body: '500 Internal Server Error\n\nServer got itself in trouble'
+  }
+}
+debug Telemetry: agents-playground-server/error {"cleanProperties":{"stack":"\"Error: Request failed with status code 500\\n    at exports.UserBotError (<REDACTED: user-file-path>:2:1255233)\\n    at ConversationUpdateUserBotAccessor.handleAxiosError (<REDACTED: user-file-path>:2:2235395)\\n    at ConversationUpdateUserBotAccessor.sendActivity (<REDACTED: user-file-path>:2:2234668)\\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)\\n    at async ConversationUpdateUserBotAccessor.sendInstallationMemberAddedActivity (<REDACTED: user-file-path>:5:331700)\"","message":"\"Request failed with status code 500\"","code":"\"UserBotError\"","innerHttpError":"{\"statusCode\":500,\"body\":\"500 Internal Server Error\\n\\nServer got itself in trouble\"}"}}
+
+log InternalServiceError: Request failed with status code 500
+    at exports.UserBotError (C:\Users\jiesu\AppData\Roaming\npm\node_modules\@microsoft\teams-app-test-tool\dist\index.js:2:1255233)
+    at ConversationUpdateUserBotAccessor.handleAxiosError (C:\Users\jiesu\AppData\Roaming\npm\node_modules\@microsoft\teams-app-test-tool\dist\index.js:2:2235395)
+    at ConversationUpdateUserBotAccessor.sendActivity (C:\Users\jiesu\AppData\Roaming\npm\node_modules\@microsoft\teams-app-test-tool\dist\index.js:2:2234668)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async ConversationUpdateUserBotAccessor.sendInstallationMemberAddedActivity (C:\Users\jiesu\AppData\Roaming\npm\node_modules\@microsoft\teams-app-test-tool\dist\index.js:5:331700) {
+  code: 'UserBotError',
+  innerHttpError: {
+    statusCode: 500,
+    body: '500 Internal Server Error\n\nServer got itself in trouble'
+  }
+}
+debug stopping web socket client
+debug stopping web socket client
+debug started web socket client
+debug started web socket client
+log Waiting for connection of endpoint: http://127.0.0.1:3978/api/messages
+log waiting for 1 resources: http://127.0.0.1:3978/api/messages
+log wait-on(50324) complete
+log Events recording disabled.
+debug Telemetry: agents-playground-server/eventsRecording {"cleanProperties":{"enabled":"false"}}
+
+debug Telemetry: agents-playground-server/getConfig {"cleanProperties":{"internalConfig":"{\"locale\":\"en-US\",\"localTimezone\":\"Asia/Shanghai\",\"channelId\":\"msteams\",\"debugConfig\":{\"eventsRecordingEnabled\":false}}"}}
+
+debug Telemetry: agents-playground-server/sendActivity {"cleanProperties":{"activityType":"installationUpdate","conversationId":"40001481-972d-4ad0-ae4b-16048fa2133b","headers":"{\"x-ms-agents-playground\":\"true\"}"}}
+
+debug Telemetry: agents-playground-server/sendActivity {"cleanProperties":{"activityType":"conversationUpdate","conversationId":"40001481-972d-4ad0-ae4b-16048fa2133b","headers":"{\"x-ms-agents-playground\":\"true\"}"}}
+
+debug Telemetry: agents-playground-server/sendActivity {"cleanProperties":{"activityType":"message","conversationId":"40001481-972d-4ad0-ae4b-16048fa2133b","headers":"{\"x-ms-agents-playground\":\"true\"}"}}
+
+debug Telemetry: agents-playground-server/sendActivity {"cleanProperties":{"activityType":"message","conversationId":"40001481-972d-4ad0-ae4b-16048fa2133b","headers":"{\"x-ms-agents-playground\":\"true\"}"}}
+
+debug stopping web socket client
+debug stopping web socket client
+debug started web socket client
+debug started web socket client
+log Waiting for connection of endpoint: http://127.0.0.1:3978/api/messages
+log waiting for 1 resources: http://127.0.0.1:3978/api/messages
+log wait-on(50324) complete
+log Events recording disabled.
+debug Telemetry: agents-playground-server/eventsRecording {"cleanProperties":{"enabled":"false"}}
+
+debug Telemetry: agents-playground-server/getConfig {"cleanProperties":{"internalConfig":"{\"locale\":\"en-US\",\"localTimezone\":\"Asia/Shanghai\",\"channelId\":\"msteams\",\"debugConfig\":{\"eventsRecordingEnabled\":false}}"}}
+
+debug Telemetry: agents-playground-server/sendActivity {"cleanProperties":{"activityType":"installationUpdate","conversationId":"40001481-972d-4ad0-ae4b-16048fa2133b","headers":"{\"x-ms-agents-playground\":\"true\"}"}}
+
+debug Telemetry: agents-playground-server/sendActivity {"cleanProperties":{"activityType":"conversationUpdate","conversationId":"40001481-972d-4ad0-ae4b-16048fa2133b","headers":"{\"x-ms-agents-playground\":\"true\"}"}}
+
+debug stopping web socket client
+debug stopping web socket client

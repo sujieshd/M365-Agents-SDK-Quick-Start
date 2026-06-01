@@ -1,0 +1,5 @@
+appsettings.json
+.venv/
+__pycache__/
+*.pyc
+devTools/*.log

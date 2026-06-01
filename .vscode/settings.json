@@ -1,5 +1,5 @@
 {
-    "python.defaultInterpreterPath": "${workspaceFolder}/M365 Agents SDK/.venv/Scripts/python.exe",
+    "python.defaultInterpreterPath": "${workspaceFolder}/.venv/Scripts/python.exe",
     "python.terminal.activateEnvironment": true,
     "chat.tools.terminal.autoApprove": {
         "/^pip show microsoft-agents-hosting-aiohttp$/": {
